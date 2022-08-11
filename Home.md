@@ -1,4 +1,4 @@
 TODO
 * Hide element in DOM
 * Handle session
-* Flip player role card at the end of the game
+* Flip players role cards at the end of the game
